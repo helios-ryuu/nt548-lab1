@@ -98,11 +98,11 @@ nt548-lab1/
 │       ├── vpc.yaml
 │       ├── security-groups.yaml
 │       └── ec2.yaml
+├── diagrams/                          # Sơ đồ kiến trúc (Draw.io / PNG)
 ├── scripts/                           # Script tự động kiểm thử từng dịch vụ & dọn tài nguyên
 │   ├── verify-infra.sh
 │   └── check-aws-cleanup.sh
-└── docs/
-    ├── diagrams/                      # Sơ đồ kiến trúc (Draw.io / PNG)
+└── docs/                    
     └── evidence/                      # Ảnh chụp minh chứng cho Báo cáo Word
 ```
 
